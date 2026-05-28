@@ -1,6 +1,19 @@
 # linux4bupt — Linux 课程作业自动化
 
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blue)](https://claude.ai/code)
+[![Platform](https://img.shields.io/badge/platform-macOS-lightgrey)](#局限性)
+[![License](https://img.shields.io/badge/license-MIT-green)](./LICENSE.txt)
+[![Version](https://img.shields.io/badge/version-0.1.0-orange)](https://github.com/Pr1meR1cK/linux4bupt)
+
 > 自动化处理 Linux 课程作业：读题 → 写脚本 → 录制终端证据 → 插入 .doc 保留原格式 → 输出提交文件。
+
+### 效率对比
+
+| | 之前（手动） | 现在（linux4bupt） |
+|---|---|---|
+| 单次作业耗时 | ~60 分钟 | **~2 分钟** |
+| 主要时间消耗 | 读题理解、手写脚本、调试、截图贴图、排版 | 对话触发 → 自动完成 |
+| 出错率 | 高（漏题、格式错误、截图遗漏） | 低（锚点对齐、格式继承、全量检查） |
 
 **目前仅支持 macOS 用户。** 核心依赖 `/usr/bin/textutil` 和 `/usr/bin/script` 为 macOS 独占工具。Linux / Windows 用户暂时无法使用。后续可通过替换文档转换和终端录制后端来扩展跨平台支持（PR welcome）。
 
